@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --font-multilingual: var(--font-inter), var(--font-telugu), var(--font-hindi),
+    var(--font-tamil), var(--font-kannada), var(--font-malayalam), system-ui,
+    -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-multilingual);
+  background-color: #fafaf9;
+  color: #1c1917;
+  -webkit-font-smoothing: antialiased;
+}
